@@ -2,7 +2,7 @@
 
 RESTful API backend built with Spring Boot. The application provides endpoints to manage a product catalog and producers, utilizing a JSON-based approach for dynamic product attributes.
 
-## 🚀 Technologies & Requirements
+##  Technologies & Requirements
 * **Java 21** (Required)
 * **Spring Boot 3.2.5**
 * **H2 Database** (In-memory)
@@ -10,14 +10,14 @@ RESTful API backend built with Spring Boot. The application provides endpoints t
 * **Lombok** (Builder pattern & Boilerplate reduction)
 * **JUnit 5 & Mockito** (Testing suite)
 
-## ⚙️ Configuration
+##  Configuration
 The application is pre-configured to run with an in-memory database. All tables are automatically created by Liquibase on startup.
 
 * **Port:** `8081`
 * **JDBC URL:** `jdbc:h2:mem:productdb`
 * **H2 Console:** `http://localhost:8081/h2-console` (Username: `admin`, Password: blank)
 
-## 🛠️ How to Run
+##  How to Run
 The project uses the **Maven Wrapper**, so you don't need to have Maven installed globally.
 
 **Using Terminal:**
@@ -26,7 +26,7 @@ The project uses the **Maven Wrapper**, so you don't need to have Maven installe
    * **Windows:** `mvnw.cmd spring-boot:run`
    * **macOS/Linux:** `./mvnw spring-boot:run`
 
-## 📖 API Summary
+##  API Summary
 
 ### Producers (`/api/producers`)
 * `GET /api/producers` - All producers.
