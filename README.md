@@ -23,7 +23,8 @@ The project uses the **Maven Wrapper**, so you don't need to have Maven installe
 **Using Terminal:**
 1. Clone the repository.
 2. In the root directory, run:
-   * **Windows:** `mvnw.cmd spring-boot:run`
+   * **Windows (PowerShell):** `.\mvnw.cmd spring-boot:run`
+   * **Windows (CMD):** `mvnw.cmd spring-boot:run`
    * **macOS/Linux:** `./mvnw spring-boot:run`
 
 ##  API Summary
