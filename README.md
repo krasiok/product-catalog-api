@@ -1,4 +1,4 @@
-#Product Catalog API
+# Product Catalog API
 
 RESTful API backend built with Spring Boot. The application provides endpoints to manage a product catalog and producers, utilizing a JSON-based approach for dynamic product attributes.
 
